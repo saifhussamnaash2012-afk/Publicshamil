@@ -18,6 +18,14 @@
   --nav-h: 84px;
 }
 
+/* ─── HOVER TRANSLATE CONTAINERS (index) ─────────────────────────────
+ * Cards/containers that lift on hover via transform: translateY(...)
+ *
+ *   .line-card:hover     → search "HOVER-TRANSLATE: line-card"
+ *   .phoenix-card:hover  → search "HOVER-TRANSLATE: phoenix-card"
+ *   .car-card:hover      → search "HOVER-TRANSLATE: car-card"
+ * ───────────────────────────────────────────────────────────────────── */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -539,6 +547,7 @@ html[dir="rtl"] .hero h1 {
   transition: border-color 0.25s ease, transform 0.25s ease;
 }
 
+/* HOVER-TRANSLATE: line-card container */
 .line-card:hover {
   transform: translateY(-2px);
 }
@@ -906,6 +915,7 @@ html[dir="rtl"] .hero h1 {
   transition: 0.3s ease;
 }
 
+/* HOVER-TRANSLATE: phoenix-card container */
 .phoenix-card:hover {
   transform: translateY(-3px);
   border-color: var(--gold);
@@ -1061,6 +1071,7 @@ html[dir="rtl"] .hero h1 {
   transition: 0.25s ease;
 }
 
+/* HOVER-TRANSLATE: car-card container */
 .car-card:hover {
   transform: translateY(-4px);
   border-color: var(--line);
