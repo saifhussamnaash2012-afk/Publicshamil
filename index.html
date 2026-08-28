@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Al Shamil · Dubai</title>
+    <meta name="description" content="Al Shamil Dubai branch. English, Arabic or French." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b0b0d'/><text x='32' y='42' text-anchor='middle' font-size='22' fill='%23c6a45a' font-family='serif'>AS</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@500&family=Noto+Naskh+Arabic:wght@600&family=Outfit:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=33" />
+  </head>
+  <body class="lang-gate">
+    <div class="lang-room" aria-hidden="true">
+      <div class="lang-stage">
+        <div class="lang-bg"></div>
+        <div class="lang-lights"></div>
+      </div>
+    </div>
+    <main class="lang-panel">
+      <p class="lang-kicker">الشامل</p>
+      <h1>AL SHAMIL</h1>
+      <p class="lang-place">Dubai branch · Al Qusais</p>
+      <div class="lang-rule"></div>
+      <p class="lang-prompt">Select language</p>
+      <nav class="lang-choices" aria-label="Language">
+        <a href="en.html"><em>EN</em><span>English</span></a>
+        <a href="ar.html" lang="ar" dir="rtl"><em>AR</em><span>العربية</span></a>
+        <a href="fr.html" lang="fr"><em>FR</em><span>Français</span></a>
+      </nav>
+    </main>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

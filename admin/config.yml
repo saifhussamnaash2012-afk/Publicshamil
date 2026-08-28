@@ -1,0 +1,113 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+publish_mode: simple
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: floor
+    label: Floor cars
+    label_singular: Floor car
+    description: Cars on the showroom floor. Upload photos and write the description that appears on the website.
+    files:
+      - name: floor_list
+        label: Floor inventory
+        file: data/cars.json
+        fields:
+          - name: cars
+            label: Cars
+            widget: list
+            summary: "{{fields.make}} {{fields.model}} {{fields.year}}"
+            collapsed: true
+            min: 0
+            fields:
+              - { label: "ID", name: id, widget: string, required: false, hint: "Leave blank for a new car." }
+              - { label: "Make / الشركة", name: make, widget: string }
+              - { label: "Model / الموديل", name: model, widget: string }
+              - { label: "Year", name: year, widget: number, required: false, value_type: int }
+              - { label: "Description / الوصف", name: note, widget: text, required: false, hint: "This text shows when a customer opens the car." }
+              - name: photos
+                label: Photos
+                label_singular: Photo
+                widget: list
+                summary: "{{fields.caption}}"
+                collapsed: true
+                min: 0
+                max: 10
+                fields:
+                  - { label: "Image", name: image, widget: image }
+                  - { label: "Caption / وصف الصورة", name: caption, widget: string, required: false }
+              - { label: "Price AED", name: price, widget: number, required: false, value_type: int }
+              - { label: "Mileage km", name: mileage, widget: number, required: false, value_type: int }
+              - { label: "Trim", name: trim, widget: string, required: false }
+              - { label: "Colour", name: color, widget: string, required: false }
+              - label: Body
+                name: body
+                widget: select
+                required: false
+                options: [SUV, Sedan, Hatchback, Pickup, Coupe, Luxury]
+              - label: Fuel
+                name: fuel
+                widget: select
+                required: false
+                options: [Petrol, Diesel, Hybrid, Plug-in Hybrid]
+              - { label: "Engine", name: engine, widget: string, required: false }
+              - { label: "Seats", name: seats, widget: number, required: false, value_type: int }
+              - { label: "Spec", name: specs, widget: select, required: false, options: [GCC, Imported] }
+              - { label: "Transmission", name: transmission, widget: string, required: false }
+              - { label: "Drivetrain", name: drivetrain, widget: string, required: false }
+              - { label: "Badge", name: badge, widget: string, required: false }
+              - { label: "Showpiece", name: featured, widget: boolean, required: false, default: false }
+              - { label: "Showpiece order", name: featuredRank, widget: number, required: false, value_type: int }
+              - { label: "Paint class", name: paintClass, widget: string, required: false }
+
+  - name: phoenix
+    label: Phoenix Collection
+    description: Accident-repaired luxury. Photos and the description you write go on the Phoenix cards.
+    files:
+      - name: phoenix_list
+        label: Phoenix cars
+        file: data/phoenix.json
+        fields:
+          - name: cars
+            label: Phoenix cars
+            widget: list
+            summary: "{{fields.make}} {{fields.model}}"
+            collapsed: true
+            min: 0
+            fields:
+              - { label: "ID", name: id, widget: string, required: false }
+              - { label: "Make / الشركة", name: make, widget: string }
+              - { label: "Model / الموديل", name: model, widget: string }
+              - { label: "Year", name: year, widget: number, required: false, value_type: int }
+              - { label: "Description / الوصف", name: note, widget: text, required: false }
+              - { label: "Accident note", name: accident, widget: text, required: false }
+              - name: photos
+                label: Photos
+                label_singular: Photo
+                widget: list
+                collapsed: true
+                min: 0
+                max: 10
+                fields:
+                  - { label: "Image", name: image, widget: image }
+                  - { label: "Caption / وصف الصورة", name: caption, widget: string, required: false }
+              - { label: "Price AED", name: price, widget: number, required: false, value_type: int }
+              - { label: "Mileage km", name: mileage, widget: number, required: false, value_type: int }
+              - { label: "Trim", name: trim, widget: string, required: false }
+              - { label: "Colour", name: color, widget: string, required: false }
+              - { label: "Lead card", name: lead, widget: boolean, required: false, default: false }
+              - { label: "Luxury", name: luxury, widget: hidden, default: true }
+              - { label: "Badge", name: badge, widget: string, required: false }
+              - { label: "Spec", name: specs, widget: select, required: false, options: [GCC, Imported] }
+              - { label: "Seats", name: seats, widget: number, required: false, value_type: int }
+              - { label: "Engine", name: engine, widget: string, required: false }
+              - { label: "Body", name: body, widget: string, required: false, default: "Luxury" }
+              - { label: "Fuel", name: fuel, widget: string, required: false }
+              - { label: "Transmission", name: transmission, widget: string, required: false }
+              - { label: "Drivetrain", name: drivetrain, widget: string, required: false }

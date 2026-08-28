@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-lang="fr" data-campaign="school">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Al Shamil automobiles et service · succursale de Dubaï</title>
+    <meta
+      name="description"
+      content="Al Shamil, succursale de Dubaï: voitures et atelier à Al Qusais."
+    />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230b0b0d'/><text x='32' y='42' text-anchor='middle' font-size='22' fill='%23c6a45a' font-family='serif'>AS</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:wght@500;600&family=Noto+Naskh+Arabic:wght@500;600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=33" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="logo" href="#top">
+          <small data-i18n="brand.mark">Al Shamil</small>
+          <strong data-i18n="brand.logo">AL SHAMIL</strong>
+        </a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#phoenix" data-i18n="nav.phoenix">Phénix</a>
+          <a href="#featured" data-i18n="nav.showpieces">Exposition</a>
+          <a href="#inventory" data-i18n="nav.inventory">Toutes les voitures</a>
+          <a href="#sell" data-i18n="nav.sell">Vendre votre voiture</a>
+          <a href="#services" data-i18n="nav.workshop">Atelier</a>
+          <a href="#about" data-i18n="nav.about">À propos</a>
+          <a href="#contact" data-i18n="nav.visit">Nous rendre visite</a>
+        </nav>
+        <div class="nav-cta">
+          <div class="lang-switch">
+            <a href="en.html" data-i18n="lang.en">Anglais</a>
+            <a href="ar.html" data-i18n="lang.ar">Arabe</a>
+            <a href="fr.html" data-i18n="lang.fr">Français</a>
+          </div>
+          <a class="btn btn-ghost" href="tel:+971544354111" data-phone dir="ltr">054 435 4111</a>
+          <a class="btn btn-gold" href="#contact" data-i18n="nav.book">Réserver une visite</a>
+          <a class="staff-login" href="admin/" data-i18n="nav.staff">Espace équipe</a>
+          <button class="menu-btn" id="menuBtn" data-i18n-aria="nav.menu" aria-label="Ouvrir le menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="school-banner">
+      <div class="wrap school-banner-inner">
+        <span data-i18n="school.banner">Rentrée scolaire</span>
+        <a href="#school" data-i18n="school.bannerCta">ATS et SUV fiables</a>
+      </div>
+    </div>
+
+    <section class="hero" id="top">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow" data-i18n="hero.eyebrow">Succursale de Dubaï</div>
+          <h1 data-i18n-html="hero.title">Des voitures à conduire.<br />Un service de confiance.</h1>
+          <p class="lead" data-i18n="hero.lead">Deux lignes de voitures à Al Qusais. Phénix est restauré après un accident. L'exposition est la courte liste à historique propre.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#phoenix" data-i18n="hero.floor">Voir Phénix</a>
+            <a class="btn btn-ghost" href="#featured" data-i18n="hero.book">Voir l'exposition</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <b data-i18n="hero.lines">Deux</b>
+              <span data-i18n="hero.stock">lignes de voitures</span>
+            </div>
+            <div>
+              <b>20+</b>
+              <span data-i18n="hero.years">ans à Dubaï</span>
+            </div>
+            <div>
+              <b data-i18n="hero.sameday">Le jour même</b>
+              <span data-i18n="hero.same">services auto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section school-block" id="school">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="school.eyebrow">Rentrée scolaire</div>
+            <h2 data-i18n="school.title">ATS et SUV fiables.</h2>
+          </div>
+          <p data-i18n="school.lead">
+            Cadillac ATS pour la semaine. SUV inspectés pour l'école, les routes de Dubaï et le week-end. L'atelier est sur le même site.
+          </p>
+        </div>
+        <div class="school-picks">
+          <article class="school-pick">
+            <strong data-i18n="school.ats">Cadillac ATS</strong>
+            <p data-i18n="school.atsText">Berline compacte pour la semaine: portail de l'école, bureau, et ville. Normes du Golfe, inspectée à Al Qusais.</p>
+          </article>
+          <article class="school-pick">
+            <strong data-i18n="school.suvs">SUV fiables</strong>
+            <p data-i18n="school.suvsText">Hauteur familiale, espace, et climatisation pour la chaleur de Dubaï. Ouvrez une fiche ci-dessous.</p>
+          </article>
+        </div>
+        <div class="school-grid" id="schoolGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="stock">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="lines.eyebrow">Stock</div>
+            <h2 data-i18n="lines.title">Deux lignes. Un atelier.</h2>
+          </div>
+          <p data-i18n="lines.lead">Phénix est restauré après un accident. L'exposition est une courte liste à historique propre.</p>
+        </div>
+        <div class="line-grid">
+          <a class="line-card line-phoenix" href="#phoenix">
+            <span class="eyebrow" data-i18n="lines.phoenixKicker">L'essentiel du stock</span>
+            <h3 data-i18n="lines.phoenixTitle">Phénix</h3>
+            <p data-i18n="lines.phoenixText">Accident réparé ici. Nous montrons l'historique, le travail, et comment elle roule aujourd'hui.</p>
+            <span class="line-go" data-i18n="lines.phoenixGo">Voir Phénix</span>
+          </a>
+          <a class="line-card line-showroom" href="#featured">
+            <span class="eyebrow" data-i18n="lines.showKicker">Une courte liste</span>
+            <h3 data-i18n="lines.showTitle">Exposition</h3>
+            <p data-i18n="lines.showText">Voitures à historique propre au sol. Moins de voitures, choisies à voir à Al Qusais.</p>
+            <span class="line-go" data-i18n="lines.showGo">Voir l'exposition</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="phoenix" id="phoenix">
+      <div class="wrap">
+        <div class="phoenix-head">
+          <div>
+            <div class="eyebrow" data-i18n="phoenix.eyebrow">Collection Phénix</div>
+            <h2 data-i18n="phoenix.title">La collection Phénix.</h2>
+          </div>
+          <p data-i18n="phoenix.lead">L'essentiel du stock. Accident réparé dans notre atelier. Historique annoncé.</p>
+        </div>
+        <div class="phoenix-promise">
+          <div>
+            <strong data-i18n="phoenix.cond">État actuel</strong>
+            <span data-i18n="phoenix.condText">Nous montrons la voiture telle qu'elle est aujourd'hui: ce qui a été réparé, comment elle roule, et à quoi s'attendre.</span>
+          </div>
+          <div>
+            <strong data-i18n="phoenix.work">Atelier prêt</strong>
+            <span data-i18n="phoenix.workText">Besoin de travaux? Nous réparons votre véhicule dans notre garage: carrosserie, peinture et mécanique, sous le même toit.</span>
+          </div>
+          <div>
+            <strong data-i18n="phoenix.see">Voir à Al Qusais</strong>
+            <span data-i18n="phoenix.seeText">Venez à Al Qusais inspecter la réparation.</span>
+          </div>
+        </div>
+        <div class="phoenix-luxury" id="phoenixLuxury"></div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="feat.eyebrow">Historique propre</div>
+            <h2 data-i18n="feat.title">Exposition.</h2>
+          </div>
+          <p data-i18n="feat.lead">Une courte liste. Voitures à historique propre, à voir à Al Qusais.</p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section about-strip" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <div class="eyebrow" data-i18n="about.eyebrow">Al Shamil · La maison complète</div>
+          <h2 data-i18n="about.title">Vendre la voiture. L'entretenir. Au même endroit.</h2>
+          <p data-i18n="about.p1">Voici la succursale Al Shamil de Dubaï. Exposition et atelier à Al Qusais. Les clients viennent pour une voiture, puis reviennent pour l'huile, les freins, la climatisation et la réparation mécanique.</p>
+          <p data-i18n="about.p2">Le stock est en deux lignes. Les Phénix ont eu un accident et ont été réparées ici. L'exposition a un historique propre. Venez les voir à Al Qusais.</p>
+          <div class="about-points">
+            <article class="about-point">
+              <span class="icon-dot">01</span>
+              <div>
+                <strong data-i18n="about.1">Historique clair</strong>
+                <p data-i18n="about.1t">Accident annoncé, ou un dossier propre. Contrôle atelier avant remise.</p>
+              </div>
+            </article>
+            <article class="about-point">
+              <span class="icon-dot">02</span>
+              <div>
+                <strong data-i18n="about.2">Atelier sur place</strong>
+                <p data-i18n="about.2t">Huile, diagnostic, moteur et boîte. Vente et service au même endroit.</p>
+              </div>
+            </article>
+            <article class="about-point">
+              <span class="icon-dot">03</span>
+              <div>
+                <strong data-i18n="about.3">Un seul site</strong>
+                <p data-i18n="about.3t">Exposition et baie ensemble à Al Qusais. Essai puis rendez-vous d'entretien.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="about-panel">
+          <span data-i18n-html="visit.addressVal">Zone industrielle Al Qusais 2<br />Dubaï, Émirats arabes unis</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="inventory">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="inv.eyebrow">Parcourir</div>
+            <h2 data-i18n="inv.title">Toutes les voitures.</h2>
+          </div>
+          <p data-i18n="inv.lead">Passez de Phénix à l'exposition. Cherchez, filtrez et ouvrez une fiche pour les photos et les détails.</p>
+        </div>
+        <div class="line-tabs" role="tablist">
+          <button class="line-tab active" type="button" data-line="all" data-i18n="filter.all">Tout</button>
+          <button class="line-tab" type="button" data-line="phoenix" data-i18n="filter.phoenix">Phénix</button>
+          <button class="line-tab" type="button" data-line="showroom" data-i18n="filter.showroom">Exposition</button>
+        </div>
+        <div class="filters">
+          <input class="search" id="search" type="search" data-i18n-placeholder="search" placeholder="Rechercher marque, modèle, sièges, carburant…" />
+          <button class="filter-chip active" data-filter="all" data-i18n="filter.all">Tout</button>
+          <button class="filter-chip" data-filter="school" data-i18n="filter.school">Rentrée</button>
+          <button class="filter-chip" data-filter="Toyota" data-i18n="brand.Toyota">Toyota</button>
+          <button class="filter-chip" data-filter="Jeep" data-i18n="brand.Jeep">Jeep</button>
+          <button class="filter-chip" data-filter="Lexus" data-i18n="brand.Lexus">Lexus</button>
+          <button class="filter-chip" data-filter="Mercedes-Benz" data-i18n="brand.Mercedes-Benz">Mercedes</button>
+          <button class="filter-chip" data-filter="BMW" data-i18n="brand.BMW">BMW</button>
+          <select id="bodyFilter">
+            <option value="all" data-i18n="body.all">Tous les types</option>
+            <option value="SUV" data-i18n="body.suv">SUV</option>
+            <option value="Sedan" data-i18n="body.sedan">Berline</option>
+            <option value="Hatchback" data-i18n="body.hatch">Compacte</option>
+            <option value="Pickup" data-i18n="body.pickup">Pick-up</option>
+            <option value="Coupe" data-i18n="body.coupe">Coupé</option>
+          </select>
+          <select id="priceFilter">
+            <option value="all" data-i18n="price.any">Tous les prix</option>
+            <option value="100" data-i18n="price.100">Moins de 100 000 dirhams</option>
+            <option value="200" data-i18n="price.200">Moins de 200 000 dirhams</option>
+            <option value="300" data-i18n="price.300">Moins de 300 000 dirhams</option>
+            <option value="500" data-i18n="price.500">Moins de 500 000 dirhams</option>
+            <option value="500plus" data-i18n="price.500plus">500 000 dirhams et plus</option>
+          </select>
+          <select id="fuelFilter">
+            <option value="all" data-i18n="fuel.all">Tous les carburants</option>
+            <option value="Petrol" data-i18n="fuel.petrol">Essence</option>
+            <option value="Diesel" data-i18n="fuel.diesel">Diesel</option>
+            <option value="Hybrid" data-i18n="fuel.hybrid">Hybride</option>
+            <option value="Plug-in Hybrid" data-i18n="fuel.phev">Hybride rechargeable</option>
+          </select>
+          <select id="seatsFilter">
+            <option value="all" data-i18n="seats.all">Tous les sièges</option>
+            <option value="2" data-i18n="seats.2">2 sièges</option>
+            <option value="4" data-i18n="seats.4">4 sièges</option>
+            <option value="5" data-i18n="seats.5">5 sièges</option>
+            <option value="7" data-i18n="seats.7">7 sièges</option>
+            <option value="8" data-i18n="seats.8">8 sièges</option>
+          </select>
+        </div>
+        <p class="muted" id="resultCount"></p>
+        <div class="car-grid" id="carGrid"></div>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="svc.eyebrow">Atelier · Al Qusais</div>
+            <h2 data-i18n="svc.title">Huile, réparation, et tout le reste.</h2>
+          </div>
+          <p data-i18n="svc.lead">Huile, mécanique, climatisation, freins et entretiens complets dans le même site que l'exposition. Nous diagnostiquons d'abord, puis nous nous accordons avant tout travail.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="eyebrow" data-i18n="svc.oilEyebrow">Le plus demandé</div>
+            <h3 data-i18n="svc.oil">Vidange</h3>
+            <p data-i18n="svc.oilText">Huile synthétique, filtre, joint de carter et contrôle multipoints. Créneaux le jour même la plupart des jours.</p>
+            <ul>
+              <li data-i18n="svc.oil1">Voitures du quotidien</li>
+              <li data-i18n="svc.oil2">Voitures européennes</li>
+              <li data-i18n="svc.oil3">Grands SUV</li>
+              <li data-i18n="svc.oil4">Haute performance, devis à part</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="eyebrow" data-i18n="svc.fixEyebrow">Mécanique</div>
+            <h3 data-i18n="svc.fix">Réparation auto</h3>
+            <p data-i18n="svc.fixText">Moteur, boîte, électricité, suspensions et voyants. Diagnostic d'abord, puis devis avant tout travail.</p>
+            <ul>
+              <li data-i18n="svc.fix1">Diagnostic ordinateur</li>
+              <li data-i18n="svc.fix2">Petits travaux mécaniques</li>
+              <li data-i18n="svc.fix3">Grosse réparation, devis d'abord</li>
+              <li data-i18n="svc.fix4">Inspection avant achat</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="eyebrow" data-i18n="svc.acEyebrow">Chaleur de Dubaï</div>
+            <h3 data-i18n="svc.ac">Climatisation</h3>
+            <p data-i18n="svc.acText">Test de pression, fuite, recharge et filtre d'habitacle. Essentiel ici.</p>
+            <ul>
+              <li data-i18n="svc.ac1">Recharge et test de performance</li>
+              <li data-i18n="svc.ac2">Filtre d'habitacle avec l'entretien</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="eyebrow" data-i18n="svc.brakeEyebrow">Sécurité</div>
+            <h3 data-i18n="svc.brake">Freins et disques</h3>
+            <p data-i18n="svc.brakeText">Plaquettes, disques et purge. Nous vous montrons les pièces avant montage.</p>
+            <ul>
+              <li data-i18n="svc.brake1">Plaquettes par essieu</li>
+              <li data-i18n="svc.brake2">Disques et performance allemande</li>
+              <li data-i18n="svc.brake3">Purge de liquide de frein</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <div class="eyebrow" data-i18n="svc.packEyebrow">Forfaits</div>
+            <h3 data-i18n="svc.pack">Petit et grand entretien</h3>
+            <p data-i18n="svc.packText">Huile, filtres, fluides et contrôle selon le calendrier de votre voiture.</p>
+            <ul>
+              <li data-i18n="svc.pack1">Petit entretien</li>
+              <li data-i18n="svc.pack2">Grand entretien</li>
+              <li data-i18n="svc.pack3">Grand entretien allemand</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="rev.eyebrow">Avis Google</div>
+            <h2 data-i18n="rev.title">Ce que disent les clients.</h2>
+          </div>
+        </div>
+        <div class="review-grid">
+          <blockquote class="review-card">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="rev.1q">
+              J'étais très satisfaite de la réparation. Excellent travail, équipe professionnelle
+              et accueillante, tout a été fait vite et sans souci. La voiture est revenue en
+              parfait état. Un grand merci à M. Abdulrahman pour sa gentillesse, sa patience et
+              son service. Je recommande vraiment cet atelier.
+            </p>
+            <footer>
+              <cite data-i18n="rev.1n">Ivona Mičeková</cite>
+              <small class="muted" data-i18n="rev.google">Google</small>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="rev.2q">
+              Ma voiture a été réparée par cette équipe via Union Insurance. Une très belle
+              expérience. Accueil client et suivi excellents. M. Hasan a été très agréable. Merci.
+            </p>
+            <footer>
+              <cite data-i18n="rev.2n">Nizar AK</cite>
+              <small class="muted" data-i18n="rev.google">Google</small>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="rev.3q">
+              Je recommande cet atelier à tout le monde. C'est le meilleur du quartier. Merci
+              M. Muhammad, vous faites un excellent travail.
+            </p>
+            <footer>
+              <cite data-i18n="rev.3n">Tarun Lalwani</cite>
+              <small class="muted" data-i18n="rev.google">Google</small>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="rev.4q">Excellent travail. Nous sommes satisfaits de l'aide de M. Hassan.</p>
+            <footer>
+              <cite data-i18n="rev.4n">Sajid Ullah</cite>
+              <small class="muted" data-i18n="rev.google">Google</small>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sell-section" id="sell">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" data-i18n="sell.eyebrow">Reprise ou vente cash</div>
+            <h2 data-i18n="sell.title">Vendez votre voiture à Al Shamil.</h2>
+          </div>
+          <p data-i18n="sell.lead">Envoyez les détails. Inspection à Al Qusais, puis une offre. Même site que l'exposition.</p>
+        </div>
+        <div class="sell-layout">
+          <div class="sell-steps">
+            <article class="sell-step">
+              <b>01</b>
+              <div>
+                <strong data-i18n="sell.s1">1. Envoyez la voiture</strong>
+                <p data-i18n="sell.s1t">Remplissez le formulaire ou WhatsApp: photos, année, kilométrage et entretien.</p>
+              </div>
+            </article>
+            <article class="sell-step">
+              <b>02</b>
+              <div>
+                <strong data-i18n="sell.s2">2. Inspection</strong>
+                <p data-i18n="sell.s2t">Amenez la voiture à Al Qusais. Accident, mécanique et papiers.</p>
+              </div>
+            </article>
+            <article class="sell-step">
+              <b>03</b>
+              <div>
+                <strong data-i18n="sell.s3">3. Évaluation</strong>
+                <p data-i18n="sell.s3t">Après l'inspection, nous envoyons un prix écrit selon l'état, le kilométrage et le marché.</p>
+              </div>
+            </article>
+            <article class="sell-step">
+              <b>04</b>
+              <div>
+                <strong data-i18n="sell.s4">4. Transfert</strong>
+                <p data-i18n="sell.s4t">Mulkiya, transfert et paiement. Nous faisons les démarches RTA avec vous.</p>
+              </div>
+            </article>
+          </div>
+          <form id="sellForm">
+            <h3 data-i18n="sell.formTitle">Parlez-nous de la voiture</h3>
+            <p class="muted" data-i18n="sell.formNote">Cela ouvre WhatsApp vers les ventes avec vos détails. Les photos peuvent suivre.</p>
+            <div class="grid">
+              <label><span data-i18n="form.name">Nom</span><input name="name" required data-i18n-placeholder="form.namePh" placeholder="Votre nom" /></label>
+              <label><span data-i18n="form.phone">Téléphone</span><input name="phone" required placeholder="05X XXX XXXX" /></label>
+            </div>
+            <div class="grid">
+              <label><span data-i18n="sell.make">Marque</span><input name="make" required data-i18n-placeholder="sell.makePh" placeholder="Toyota, Lexus, BMW…" /></label>
+              <label><span data-i18n="sell.model">Modèle</span><input name="model" required data-i18n-placeholder="sell.modelPh" placeholder="Land Cruiser, Camry…" /></label>
+            </div>
+            <div class="grid grid-3">
+              <label><span data-i18n="sell.year">Année</span><input name="year" type="number" min="1990" max="2027" required /></label>
+              <label><span data-i18n="sell.mileage">Kilométrage (km)</span><input name="mileage" type="number" min="0" required /></label>
+              <label><span data-i18n="sell.price">Prix demandé (dirhams)</span><input name="price" type="number" min="0" required /></label>
+            </div>
+            <div class="grid">
+              <label><span data-i18n="sell.trim">Finition</span><input name="trim" required /></label>
+              <label><span data-i18n="sell.color">Couleur</span><input name="color" required /></label>
+            </div>
+            <div class="grid grid-3">
+              <label>
+                <span data-i18n="sell.body">Carrosserie</span>
+                <select name="body" required>
+                  <option value="" data-i18n="sell.choose">Choisir</option>
+                  <option value="SUV" data-i18n="body.suv">SUV</option>
+                  <option value="Sedan" data-i18n="body.sedan">Berline</option>
+                  <option value="Hatchback" data-i18n="body.hatch">Compacte</option>
+                  <option value="Pickup" data-i18n="body.pickup">Pick-up</option>
+                  <option value="Coupe" data-i18n="body.coupe">Coupé</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="sell.fuel">Carburant</span>
+                <select name="fuel" required>
+                  <option value="" data-i18n="sell.choose">Choisir</option>
+                  <option value="Petrol" data-i18n="fuel.petrol">Essence</option>
+                  <option value="Diesel" data-i18n="fuel.diesel">Diesel</option>
+                  <option value="Hybrid" data-i18n="fuel.hybrid">Hybride</option>
+                  <option value="Plug-in Hybrid" data-i18n="fuel.phev">Hybride rechargeable</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="sell.seats">Sièges</span>
+                <select name="seats" required>
+                  <option value="" data-i18n="sell.choose">Choisir</option>
+                  <option value="2" data-i18n="seats.2">2 sièges</option>
+                  <option value="4" data-i18n="seats.4">4 sièges</option>
+                  <option value="5" data-i18n="seats.5">5 sièges</option>
+                  <option value="7" data-i18n="seats.7">7 sièges</option>
+                  <option value="8" data-i18n="seats.8">8 sièges</option>
+                </select>
+              </label>
+            </div>
+            <div class="grid">
+              <label>
+                <span data-i18n="sell.spec">Norme régionale</span>
+                <select name="spec" required>
+                  <option value="" data-i18n="sell.choose">Choisir</option>
+                  <option value="GCC" data-i18n="sell.specGcc">GCC</option>
+                  <option value="Imported" data-i18n="sell.specImport">Importée</option>
+                  <option value="Not sure" data-i18n="sell.specUnsure">Je ne sais pas</option>
+                </select>
+              </label>
+              <label>
+                <span data-i18n="sell.accident">Historique accident</span>
+                <select name="accident" required>
+                  <option value="" data-i18n="sell.choose">Choisir</option>
+                  <option value="No accidents" data-i18n="sell.accNo">Sans accident</option>
+                  <option value="Accident, repaired" data-i18n="sell.accYes">Accident, réparé</option>
+                  <option value="Not sure" data-i18n="sell.accUnsure">Je ne sais pas</option>
+                </select>
+              </label>
+            </div>
+            <label><span data-i18n="sell.notes">Notes</span><textarea name="notes" required data-i18n-placeholder="sell.notesPh" placeholder="Entretien, options, tout ce que nous devons savoir"></textarea></label>
+            <button class="btn btn-gold" type="submit" data-i18n="sell.send">Envoyer sur WhatsApp</button>
+            <p class="form-msg" id="sellFormMsg" data-i18n="sell.ok">Ouverture de WhatsApp vers les ventes Al Shamil.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-card">
+          <div class="eyebrow" data-i18n="visit.eyebrow">Visite</div>
+          <h3 data-i18n="visit.title">Al Shamil, succursale de Dubaï</h3>
+          <p data-i18n="visit.lead">Exposition et atelier sur le même site. Essais dès 9h.</p>
+          <div class="contact-list">
+            <div>
+              <small class="muted" data-i18n="visit.address">Adresse</small>
+              <strong data-address data-i18n-html="visit.addressVal">Zone industrielle Al Qusais 2<br />Dubaï, Émirats arabes unis</strong>
+            </div>
+            <div>
+              <small class="muted" data-i18n="visit.sales">Atelier</small>
+              <strong><a href="tel:+971544354111" data-phone dir="ltr">054 435 4111</a></strong>
+            </div>
+            <div>
+              <small class="muted" data-i18n="visit.whatsapp">WhatsApp</small>
+              <strong><a href="https://wa.me/971544354111" target="_blank" rel="noreferrer" data-whatsapp="text" dir="ltr">054 435 4111</a></strong>
+            </div>
+            <div>
+              <small class="muted" data-i18n="visit.gm">Directeur général</small>
+              <p class="contact-note" data-i18n="visit.gmLead">Joignez le directeur général en personne, pour tout ce qui demande son attention.</p>
+              <strong><a href="tel:+971504156904" data-gm-phone dir="ltr">050 415 6904</a></strong>
+              <strong><a href="https://wa.me/971504156904" target="_blank" rel="noreferrer" data-gm-whatsapp data-i18n="visit.whatsapp">WhatsApp</a></strong>
+            </div>
+            <div>
+              <small class="muted" data-i18n="visit.hours">Horaires</small>
+              <strong data-hours data-i18n-html="visit.hoursVal">Sam-jeu 9h00 à 21h00<br />Vendredi fermé</strong>
+            </div>
+          </div>
+          <a class="btn btn-gold" href="https://maps.app.goo.gl/zdtQQFthMNp62nmDA" target="_blank" rel="noreferrer" data-maps data-i18n="visit.maps">Ouvrir la carte</a>
+        </div>
+        <form id="visitForm">
+          <h3 data-i18n="form.title">Réserver un essai ou un entretien</h3>
+          <p class="muted" data-i18n="form.note">Cela ouvre WhatsApp vers Al Shamil avec votre demande.</p>
+          <div class="grid">
+            <label><span data-i18n="form.name">Nom</span><input name="name" required data-i18n-placeholder="form.namePh" placeholder="Votre nom" /></label>
+            <label><span data-i18n="form.phone">Téléphone</span><input name="phone" required placeholder="05X XXX XXXX" /></label>
+          </div>
+          <label>
+            <span data-i18n="form.want">Je souhaite</span>
+            <select name="intent" required>
+              <option value="" data-i18n="form.choose">Choisir</option>
+              <option value="testdrive" data-i18n="form.opt1">Essayer une voiture</option>
+              <option value="price" data-i18n="form.opt2">Demander un prix</option>
+              <option value="oil" data-i18n="form.opt3">Vidange</option>
+              <option value="repair" data-i18n="form.opt4">Réparation / diagnostic</option>
+              <option value="service" data-i18n="form.opt5">Entretien complet</option>
+            </select>
+          </label>
+          <label><span data-i18n="form.msg">Message</span><textarea name="message" required data-i18n-placeholder="form.msgPh" placeholder="Quelle voiture, ou que fait la voiture?"></textarea></label>
+          <button class="btn btn-gold" type="submit" data-i18n="form.send">Envoyer sur WhatsApp</button>
+          <p class="form-msg" id="formMsg" data-i18n="form.ok">Ouverture de WhatsApp vers Al Shamil.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap foot">
+        <div>
+          <strong data-i18n="brand.logo">AL SHAMIL</strong> · <span data-i18n="foot.branch">Succursale de Dubaï</span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa" href="https://wa.me/971544354111" target="_blank" rel="noreferrer" data-i18n-aria="visit.whatsapp" aria-label="WhatsApp" data-whatsapp>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.5 3.5A11 11 0 0 0 2.1 17.8L1 23l5.3-1.1A11 11 0 0 0 20.5 3.5zm-8.5 17a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.2.7.7-3.1-.2-.3A9.1 9.1 0 1 1 12 20.5zm5-6.8c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.3 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.1-.3a.5.5 0 0 0 0-.5c0-.1-.6-1.5-.8-2s-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 15 15 0 0 0 1.5.6 3.6 3.6 0 0 0 1.6.1 2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3z"/>
+      </svg>
+    </a>
+
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <button class="close-x" id="closeModal" data-i18n-aria="js.close" aria-label="Fermer">×</button>
+      <div class="modal-card" id="modalCard"></div>
+    </div>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" data-i18n-aria="js.lightbox" aria-label="Photos">
+      <button class="lightbox-close" id="lightboxClose" type="button" data-i18n-aria="js.close" aria-label="Fermer">×</button>
+      <button class="lightbox-nav prev" id="lightboxPrev" type="button" data-i18n-aria="js.prev" aria-label="Photo précédente">‹</button>
+      <img id="lightboxImg" alt="" />
+      <button class="lightbox-nav next" id="lightboxNext" type="button" data-i18n-aria="js.next" aria-label="Photo suivante">›</button>
+      <div class="lightbox-count" id="lightboxCount">1 / 10</div>
+    </div>
+
+    <script src="js/cars.js?v=10"></script>
+    <script src="js/phoenix.js?v=6"></script>
+    <script src="js/store.js?v=6"></script>
+    <script src="js/db.js?v=15"></script>
+    <script src="js/i18n.js?v=18"></script>
+    <script src="js/app.js?v=20"></script>
+  </body>
+</html>

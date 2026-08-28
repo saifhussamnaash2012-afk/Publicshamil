@@ -1,0 +1,552 @@
+{
+  "cars": [
+    {
+      "id": "sf90-yellow",
+      "make": "Ferrari",
+      "model": "SF90 Stradale",
+      "year": 2023,
+      "trim": "Assetto Fiorano",
+      "color": "Giallo Modena Yellow",
+      "price": 1485000,
+      "mileage": 8400,
+      "body": "Coupe",
+      "fuel": "Plug-in Hybrid",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 2,
+      "engine": "4.0L V8 PHEV \u00b7 986 hp",
+      "badge": "Showpiece",
+      "note": "Maranello yellow, low kilometres, one of the most powerful road Ferraris ever built.",
+      "featured": true,
+      "featuredRank": 1,
+      "photos": [
+        {
+          "image": "/images/ferrari-sf90-yellow.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "ghost-royal",
+      "make": "Rolls-Royce",
+      "model": "Ghost",
+      "year": 2024,
+      "trim": "Bespoke",
+      "color": "Ice to Royal Blue",
+      "price": 1495000,
+      "mileage": 6200,
+      "body": "Sedan",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "6.75L V12 Twin-Turbo",
+      "badge": "Bespoke paint",
+      "note": "Custom light-ice to royal sapphire finish. Starlight headliner, picnic tables, quietest cabin in the showroom.",
+      "featured": true,
+      "featuredRank": 2,
+      "paintClass": "royal-fade",
+      "photos": [
+        {
+          "image": "/images/rolls-ghost-royal-blue.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "escalade-2025",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year": 2025,
+      "trim": "Sport Platinum",
+      "color": "Black Raven",
+      "price": 489000,
+      "mileage": 3100,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "6.2L V8 \u00b7 420 hp",
+      "badge": "2025 model",
+      "note": "Latest Escalade Sport Platinum. AKG studio audio, 38-inch curved display, captain seats.",
+      "featured": true,
+      "featuredRank": 4,
+      "photos": [
+        {
+          "image": "/images/cadillac-escalade-2025.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "cadillac-ats",
+      "make": "Cadillac",
+      "model": "ATS",
+      "year": 2018,
+      "trim": "2.0T Luxury",
+      "color": "Crystal White",
+      "price": 72000,
+      "mileage": 84000,
+      "body": "Sedan",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "RWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "2.0L Turbo \u00b7 272 hp",
+      "badge": "Back to school",
+      "note": "School run pick. Compact Cadillac sedan for the daily drive, inspected in Al Qusais.",
+      "photos": [
+        {
+          "image": "/images/cadillac-ats.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "bentley-gt-2022",
+      "make": "Bentley",
+      "model": "Continental GT",
+      "year": 2022,
+      "trim": "V8",
+      "color": "British Racing Green",
+      "price": 1000000,
+      "mileage": 14800,
+      "body": "Coupe",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 4,
+      "engine": "4.0L V8 Twin-Turbo",
+      "badge": "AED 1 million",
+      "note": "Priced at a round AED 1,000,000 for the owner demo. Typical Dubai GT V8 money for a low-mile 2022 GCC car.",
+      "featured": true,
+      "featuredRank": 3,
+      "photos": [
+        {
+          "image": "/images/bentley-continental.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "es300h-2023",
+      "make": "Lexus",
+      "model": "ES 300h",
+      "year": 2023,
+      "trim": "Luxury",
+      "color": "Sonic Silver",
+      "price": 142000,
+      "mileage": 27600,
+      "body": "Sedan",
+      "fuel": "Hybrid",
+      "transmission": "Automatic",
+      "drivetrain": "FWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "2.5L Hybrid",
+      "photos": [
+        {
+          "image": "/images/lexus-es.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "gx460-2023",
+      "make": "Lexus",
+      "model": "GX 460",
+      "year": 2023,
+      "trim": "Premium",
+      "color": "Beige",
+      "price": 195000,
+      "mileage": 29200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "4.6L V8",
+      "photos": [
+        {
+          "image": "/images/lexus-gx.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "gle450-2023",
+      "make": "Mercedes-Benz",
+      "model": "GLE 450",
+      "year": 2023,
+      "trim": "AMG Line",
+      "color": "Black",
+      "price": 248000,
+      "mileage": 30500,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "3.0L I6 Mild Hybrid",
+      "photos": [
+        {
+          "image": "/images/mercedes-gle.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "x7-40i-2022",
+      "make": "BMW",
+      "model": "X7 xDrive40i",
+      "year": 2022,
+      "trim": "M Sport",
+      "color": "Black",
+      "price": 268000,
+      "mileage": 41200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "3.0L I6 Turbo",
+      "photos": [
+        {
+          "image": "/images/bmw-x7.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "patrol-ti-2024",
+      "make": "Nissan",
+      "model": "Patrol",
+      "year": 2024,
+      "trim": "Titanium",
+      "color": "Black",
+      "price": 235000,
+      "mileage": 18700,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 8,
+      "engine": "4.0L V6",
+      "photos": [
+        {
+          "image": "/images/nissan-patrol.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "crv-2023",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2023,
+      "trim": "Touring",
+      "color": "Grey",
+      "price": 98000,
+      "mileage": 31200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "1.5L Turbo",
+      "photos": [
+        {
+          "image": "/images/honda-crv.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "santafe-2024",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "year": 2024,
+      "trim": "Calligraphy",
+      "color": "Black",
+      "price": 118000,
+      "mileage": 14200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "2.5L Turbo",
+      "photos": [
+        {
+          "image": "/images/hyundai-santafe.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "yukon-2023",
+      "make": "GMC",
+      "model": "Yukon",
+      "year": 2023,
+      "trim": "Denali",
+      "color": "Black",
+      "price": 245000,
+      "mileage": 26800,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "6.2L V8",
+      "photos": [
+        {
+          "image": "/images/gmc-yukon.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "explorer-2024",
+      "make": "Ford",
+      "model": "Explorer",
+      "year": 2024,
+      "trim": "Limited",
+      "color": "White",
+      "price": 135000,
+      "mileage": 19300,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "2.3L Turbo",
+      "photos": [
+        {
+          "image": "/images/ford-explorer.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "tahoe-2023",
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "year": 2023,
+      "trim": "LT",
+      "color": "Black",
+      "price": 198000,
+      "mileage": 33400,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 8,
+      "engine": "5.3L V8",
+      "photos": [
+        {
+          "image": "/images/chevy-tahoe.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "qx80-2022",
+      "make": "Infiniti",
+      "model": "QX80",
+      "year": 2022,
+      "trim": "Luxe",
+      "color": "Graphite Shadow",
+      "price": 165000,
+      "mileage": 48700,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 8,
+      "engine": "5.6L V8",
+      "photos": [
+        {
+          "image": "/images/infiniti-qx80.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "wrangler-sahara-2023",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year": 2023,
+      "trim": "Sahara",
+      "color": "Sarge Green",
+      "price": 168000,
+      "mileage": 24600,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "3.6L V6",
+      "photos": [
+        {
+          "image": "/images/jeep-wrangler.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "golf-2023",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2023,
+      "trim": "Life",
+      "color": "White",
+      "price": 78000,
+      "mileage": 22100,
+      "body": "Hatchback",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "FWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "1.4L Turbo",
+      "photos": [
+        {
+          "image": "/images/vw-golf-hatch.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "lc-vx-2024",
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year": 2024,
+      "trim": "VX",
+      "color": "Pearl White",
+      "price": 289000,
+      "mileage": 15600,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 8,
+      "engine": "3.5L Twin-Turbo V6",
+      "photos": [
+        {
+          "image": "/images/toyota-land-cruiser.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "hilux-2024",
+      "make": "Toyota",
+      "model": "Hilux",
+      "year": 2024,
+      "trim": "Adventure",
+      "color": "White",
+      "price": 118000,
+      "mileage": 21400,
+      "body": "Pickup",
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "2.8L Diesel",
+      "photos": [
+        {
+          "image": "/images/toyota-hilux.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "pajero-2021",
+      "make": "Mitsubishi",
+      "model": "Pajero",
+      "year": 2021,
+      "trim": "GLS",
+      "color": "Beige",
+      "price": 98000,
+      "mileage": 68200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "3.8L V6",
+      "photos": [
+        {
+          "image": "/images/mitsubishi-pajero.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "cx5-2024",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2024,
+      "trim": "GT",
+      "color": "Soul Red",
+      "price": 105000,
+      "mileage": 17800,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 5,
+      "engine": "2.5L I4",
+      "photos": [
+        {
+          "image": "/images/mazda-cx5.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "sorento-2024",
+      "make": "Kia",
+      "model": "Sorento",
+      "year": 2024,
+      "trim": "EX",
+      "color": "Black",
+      "price": 112000,
+      "mileage": 19200,
+      "body": "SUV",
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "specs": "GCC",
+      "seats": 7,
+      "engine": "2.5L Turbo",
+      "photos": [
+        {
+          "image": "/images/kia-sorento.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ]
+}
